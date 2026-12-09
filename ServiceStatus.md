@@ -1,3 +1,3 @@
-## Service status - Planned maintenance
+## Service status - Reduced Service
 
-The IT network infrastructure hardware in Liverpool is due to be replaced between 08:00 am 22/08/2026 to 08:00 am 24/08/2026. During this time, the NVS will remain operational, but should be considered at risk. The Vocabulary Editor tool will be unavailable during this period. Please accept our apologies for the inconvenience caused.
+Please be aware that there will be reduced service over the Christmas period from Friday 18th December to Sunday 3rd January (inclusive). Any requests received during this period will be picked up from Monday 4th January 2027.
